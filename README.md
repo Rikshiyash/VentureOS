@@ -1,6 +1,6 @@
-﻿<div align="center">
+<div align="center">
 
-![VentureOS Hero](public/readme_hero.png)
+![VentureOS Hero](https://raw.githubusercontent.com/Rikshiyash/VentureOS/main/public/readme_hero.png)
 
 # 🚀 VentureOS
 ### *AI-Powered Startup Intelligence OS*
@@ -24,7 +24,7 @@ build your pitch deck, estimate burn rates, assess risks, and plan your 90-day M
 
 ## 🧠 The Multi-Agent System
 
-![Multi-Agent System](public/readme_agents.png)
+![Multi-Agent System](https://raw.githubusercontent.com/Rikshiyash/VentureOS/main/public/readme_agents.png)
 
 VentureOS orchestrates a **DAG (Directed Acyclic Graph)** of AI agents that run in structured batches — sharing context and building on each other's findings — like a real VC analyst team working in parallel.
 
@@ -75,7 +75,7 @@ IDEA INPUT
 
 ## 📐 Metrics & What They Mean
 
-![Metrics Dashboard](public/readme_metrics.png)
+![Metrics Dashboard](https://raw.githubusercontent.com/Rikshiyash/VentureOS/main/public/readme_metrics.png)
 
 ### 🌍 Market Size — TAM / SAM / SOM
 The Market Analysis Agent calculates three nested market tiers **specific to your target countries** (not global totals):
@@ -205,7 +205,7 @@ Each week contains specific tasks, success metrics, and an owner role.
 
 ## 🏗️ Architecture
 
-![Tech Stack](public/readme_techstack.png)
+![Tech Stack](https://raw.githubusercontent.com/Rikshiyash/VentureOS/main/public/readme_techstack.png)
 
 ```
 ┌──────────────────────────────────────────────────────────┐
