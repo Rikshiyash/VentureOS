@@ -39,3 +39,27 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# test/output files
+ventureOS-backend/curl_output.txt
+ventureOS-backend/output.txt
+ventureOS-backend/test_output.txt
+ventureOS-backend/test_pitch_deck.pptx
+ventureOS-backend/test_venture_report.pdf
+ventureOS-backend/test_body.json
+ventureOS-backend/data/
+
+# redis windows binary (large)
+redis_win/
+redis.zip
